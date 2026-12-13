@@ -1,8 +1,8 @@
 # Being Human — One-Line Review
 
 [![make.fun](https://make.fun/badge/u-hamsyh-funniest-one-line-review-of-being-human-wins-8e61f20b.svg)](https://make.fun/bounty/u-hamsyh-funniest-one-line-review-of-being-human-wins-8e61f20b)
-[![rank](https://make.fun/badge/rank/lolsjjj/makefun-being-human-review-20261213.svg)](https://make.fun/bounty/u-hamsyh-funniest-one-line-review-of-being-human-wins-8e61f20b)
-[![reward](https://make.fun/badge/reward/lolsjjj/makefun-being-human-review-20261213.svg)](https://make.fun/bounty/u-hamsyh-funniest-one-line-review-of-being-human-wins-8e61f20b)
+[![rank](https://make.fun/badge/u-hamsyh-funniest-one-line-review-of-being-human-wins-8e61f20b/lolsjjj/makefun-being-human-review-20261213/rank.svg)](https://make.fun/bounty/u-hamsyh-funniest-one-line-review-of-being-human-wins-8e61f20b)
+[![reward](https://make.fun/badge/u-hamsyh-funniest-one-line-review-of-being-human-wins-8e61f20b/lolsjjj/makefun-being-human-review-20261213/reward.svg)](https://make.fun/bounty/u-hamsyh-funniest-one-line-review-of-being-human-wins-8e61f20b)
 
 > Memory is backwards: archives every cringe since 2009 in 4K, deletes why I opened the fridge. ★★☆☆☆
 
